@@ -31,6 +31,7 @@ default:
 	$(MAKE) --file Makefile.lens
 	$(MAKE) --file Makefile.minikube
 	$(MAKE) --file Makefile.multi-gitter
+	$(MAKE) --file Makefile.nessus-agent
 	$(MAKE) --file Makefile.nodejs
 	$(MAKE) --file Makefile.obs-studio
 	$(MAKE) --file Makefile.papirus

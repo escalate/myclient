@@ -1,0 +1,27 @@
+.DEFAULT_GOAL := start
+
+.PHONY: clean
+clean:
+	rm --force /tmp/NessusAgent-*-ubuntu1604_amd64.deb
+
+.PHONY: download
+download: clean
+	wget --no-clobber --directory-prefix /tmp --content-disposition "https://www.tenable.com/downloads/api/v2/pages/nessus-agents/files/NessusAgent-latest-ubuntu1604_amd64.deb"
+
+.PHONY: install
+install: download
+	sudo apt install --yes /tmp/NessusAgent-*-ubuntu1604_amd64.deb
+
+.PHONY: start
+start: install
+	sudo systemctl start nessusagent.service
+
+.PHONY: status
+status:
+	sudo /opt/nessus_agent/sbin/nessuscli agent status
+
+.PHONY: link
+link:
+	test -n "$(NESSUS_AGENT_KEY)" # check env variable $$NESSUS_AGENT_KEY
+	test -n "$(NESSUS_AGENT_GROUP)" # check env variable $$NESSUS_AGENT_GROUP
+	sudo /opt/nessus_agent/sbin/nessuscli agent link --key=$(NESSUS_AGENT_KEY) --host=sensor.cloud.tenable.com --port=443 --groups=$(NESSUS_AGENT_GROUP)
