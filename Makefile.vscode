@@ -1,5 +1,24 @@
 .DEFAULT_GOAL := install
 
+VSCODE_EXTENSIONS = \
+	anthropic.claude-code \
+	charliermarsh.ruff \
+	dhoeric.ansible-vault \
+	docker.docker \
+	editorconfig.editorconfig \
+	exiasr.hadolint \
+	github.vscode-github-actions \
+	gitlab.gitlab-workflow \
+	hashicorp.terraform \
+	mkhl.shfmt \
+	ms-python.python \
+	ms-vscode-remote.vscode-remote-extensionpack \
+	redhat.ansible \
+	redhat.vscode-yaml \
+	samuelcolvin.jinjahtml \
+	sqlfluff.vscode-sqlfluff \
+	timonwong.shellcheck
+
 .PHONY: repository
 repository:
 	sudo sh -c 'echo "deb [arch=$(shell dpkg --print-architecture) signed-by=/usr/share/keyrings/microsoft.gpg] https://packages.microsoft.com/repos/code stable main" > /etc/apt/sources.list.d/vscode.list'
@@ -15,3 +34,13 @@ update: key
 .PHONY: install
 install: update
 	sudo apt-get install --yes code
+
+.PHONY: list-extensions
+list-extensions: install
+	code --list-extensions > /tmp/vscode-extensions-$(shell date +%Y-%m-%d-%H-%M).txt
+
+.PHONY: install-extensions
+install-extensions:
+	for extension in $(VSCODE_EXTENSIONS); do \
+		code --install-extension "$$extension" --force; \
+	done
