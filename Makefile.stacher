@@ -1,0 +1,15 @@
+.DEFAULT_GOAL := install
+
+latest_version := $(shell curl --silent "https://api.stacher.io/api/update/linux/x64/0.0.0" | jq --raw-output '.url')
+
+.PHONY: clean
+clean:
+	rm --force /tmp/stacher*.deb
+
+.PHONY: download
+download: clean
+	wget --no-clobber --directory-prefix /tmp --content-disposition "$(latest_version)"
+
+.PHONY: install
+install: download
+	sudo apt install --yes /tmp/stacher*.deb

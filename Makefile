@@ -35,6 +35,7 @@ default:
 	$(MAKE) --file Makefile.nodejs
 	$(MAKE) --file Makefile.obs-studio
 	$(MAKE) --file Makefile.papirus
+	$(MAKE) --file Makefile.stacher
 	$(MAKE) --file Makefile.syft
 	$(MAKE) --file Makefile.trivy
 	$(MAKE) --file Makefile.vagrant
