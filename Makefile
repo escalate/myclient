@@ -36,7 +36,6 @@ default:
 	$(MAKE) --file Makefile.obs-studio
 	$(MAKE) --file Makefile.papirus
 	$(MAKE) --file Makefile.syft
-	$(MAKE) --file Makefile.teamviewer
 	$(MAKE) --file Makefile.trivy
 	$(MAKE) --file Makefile.vagrant
 	$(MAKE) --file Makefile.vagrant-plugins
