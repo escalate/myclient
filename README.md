@@ -6,7 +6,7 @@
 
 ## Requirements
 
-- OS: Ubuntu 24.04 LTS
+- OS: Ubuntu 26.04 LTS
 
 ## Secrets
 
@@ -68,44 +68,6 @@ mv [RESTOREDIR]/Documents ~/Documents/
 
 - Machine -> Add...
 - Open .vbox file
-
-### Visual Studio Code - Extensions
-
-- Open VSCode
-  - Open Extensions tab
-    - [Ansible-vault](https://marketplace.visualstudio.com/items?itemName=dhoeric.ansible-vault)
-    - [Ansible](https://marketplace.visualstudio.com/items?itemName=redhat.ansible)
-    - [Better Jinja](https://marketplace.visualstudio.com/items?itemName=samuelcolvin.jinjahtml)
-    - [Black Formatter](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter)
-    - [Claude Code](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code)
-    - [Container Tools](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-containers)
-    - [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
-    - [Docker DX](https://marketplace.visualstudio.com/items?itemName=docker.docker)
-    - [EditorConfig](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
-    - [Flake8](https://marketplace.visualstudio.com/items?itemName=ms-python.flake8)
-    - [GitHub Actions](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions)
-    - [GitHub Copilot Chat](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat)
-    - [GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot)
-    - [GitLab Workflow](https://marketplace.visualstudio.com/items?itemName=GitLab.gitlab-workflow)
-    - [Hadolint](https://marketplace.visualstudio.com/items?itemName=exiasr.hadolint)
-    - [HashiCorp Terraform](https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform)
-    - [isort](https://marketplace.visualstudio.com/items?itemName=ms-python.isort)
-    - [Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools)
-    - [Make support and task provider](https://marketplace.visualstudio.com/items?itemName=carlos-algms.make-task-provider)
-    - [Makefile Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.makefile-tools)
-    - [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)
-    - [Python Debugger](https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy)
-    - [Python Environments](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-python-envs)
-    - [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
-    - [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff)
-    - [ShellCheck](https://marketplace.visualstudio.com/items?itemName=timonwong.shellcheck)
-    - [shfmt](https://marketplace.visualstudio.com/items?itemName=mkhl.shfmt)
-    - [SonarQube for IDE](https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode)
-    - [YAML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml)
-
-### Stacher7
-
-- URL: https://stacher.io/
 
 ## License
 
